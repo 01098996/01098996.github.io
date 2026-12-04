@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "title_zh": "模型能力与使用方式｜Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "source": "Google Research",
+      "published": "2026-12-03T17:11:00+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-05T02:04:00.517956+08:00",
+      "category": "模型进展",
+      "excerpt": "",
+      "summary": "Google Research相关内容涉及模型能力与使用方式。模型消息可以作为选型线索，实际价值仍要在自己的任务上验证。比较同一输入下的正确率、响应时间和调用限制，比只看演示更有帮助。",
+      "reading": "## 来源事实\n\n公开来源为 Google Research，来源发布时间为 2026-12-03T17:11:00+00:00。标题与订阅信息涉及模型能力与使用方式。\n\n## 短解读（分析）\n\n模型消息可以作为选型线索，实际价值仍要在自己的任务上验证。比较同一输入下的正确率、响应时间和调用限制，比只看演示更有帮助。",
+      "question": "版本、开放方式与评测条件是否明确？结果能否在同一任务上比较？",
+      "tags": [
+        "模型进展"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
+    },
+    {
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "title_zh": "工具连接与自动化｜How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva",
+      "source": "Latent Space",
+      "published": "2026-11-30T15:00:00+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-05T02:04:00.517956+08:00",
+      "category": "工具与应用",
+      "excerpt": "",
+      "summary": "Latent Space相关内容涉及MCP、评测、基准测试。连接外部工具会扩大能力，也会增加出错的位置。先在只读、小范围任务中检查输入输出、权限和错误返回，再决定是否接入真实工作流。",
+      "reading": "## 来源事实\n\n公开来源为 Latent Space，来源发布时间为 2026-11-30T15:00:00+00:00。标题与订阅信息涉及MCP、评测、基准测试。\n\n## 短解读（分析）\n\n连接外部工具会扩大能力，也会增加出错的位置。先在只读、小范围任务中检查输入输出、权限和错误返回，再决定是否接入真实工作流。",
+      "question": "来源有没有说明权限范围、敏感数据处理和工具出错后的行为？",
+      "tags": [
+        "MCP",
+        "评测",
+        "基准测试",
+        "工具与应用"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
+    }
+  ]
+}
