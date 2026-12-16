@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title_zh": "评测与可靠性｜How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor",
+      "source": "Latent Space",
+      "published": "2026-12-15T21:51:03+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-17T05:47:09.354044+08:00",
+      "category": "评测与可靠性",
+      "excerpt": "",
+      "summary": "Latent Space相关内容涉及评测、基准测试。评测结论依赖测试集和执行条件。将失败样例、重复运行的波动与成本一起看，才能判断一个改进是否适合真实任务。",
+      "reading": "## 来源事实\n\n公开来源为 Latent Space，来源发布时间为 2026-12-15T21:51:03+00:00。标题与订阅信息涉及评测、基准测试。\n\n## 短解读（分析）\n\n评测结论依赖测试集和执行条件。将失败样例、重复运行的波动与成本一起看，才能判断一个改进是否适合真实任务。",
+      "question": "测试集、对照条件和失败样例是否公开？结论适用于什么任务？",
+      "tags": [
+        "评测",
+        "基准测试",
+        "评测与可靠性"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "title_zh": "编程助手｜How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-17T05:47:09.354044+08:00",
+      "category": "AI 编程实践",
+      "excerpt": "",
+      "summary": "Codex相关内容涉及Codex。工具能否帮上忙，取决于它在现有项目里如何定位文件、执行检查并呈现改动。可以用一个小修复任务比较完成时间和人工复核量。",
+      "reading": "## 来源事实\n\n公开来源为 OpenAI，来源发布时间为 2026-12-14T00:00:00+00:00。标题与订阅信息涉及Codex。\n\n## 短解读（分析）\n\n工具能否帮上忙，取决于它在现有项目里如何定位文件、执行检查并呈现改动。可以用一个小修复任务比较完成时间和人工复核量。",
+      "question": "来源是否给出了可复现的仓库、执行权限和验证步骤？",
+      "tags": [
+        "Codex",
+        "AI 编程实践"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
+    }
+  ]
+}
