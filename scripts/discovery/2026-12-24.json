@@ -40,6 +40,49 @@
       "content_kind": "brief",
       "summary_kind": "rule_based_brief",
       "evidence_kind": "public_feed_metadata"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title_zh": "评测与可靠性｜Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "source": "Hamel Husain",
+      "published": "2026-12-17T08:00:00+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-24T07:06:22.963426+08:00",
+      "category": "评测与可靠性",
+      "excerpt": "",
+      "summary": "Hamel Husain相关内容涉及评测、基准测试。评测结论依赖测试集和执行条件。将失败样例、重复运行的波动与成本一起看，才能判断一个改进是否适合真实任务。",
+      "reading": "## 来源事实\n\n公开来源为 Hamel Husain，来源发布时间为 2026-12-17T08:00:00+00:00。标题与订阅信息涉及评测、基准测试。\n\n## 短解读（分析）\n\n评测结论依赖测试集和执行条件。将失败样例、重复运行的波动与成本一起看，才能判断一个改进是否适合真实任务。",
+      "question": "测试集、对照条件和失败样例是否公开？结论适用于什么任务？",
+      "tags": [
+        "评测",
+        "基准测试",
+        "评测与可靠性"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title_zh": "模型发布｜Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "date_kind": "feed_published",
+      "discovered_at": "2026-12-24T07:06:22.963426+08:00",
+      "category": "模型进展",
+      "excerpt": "",
+      "summary": "原标题是一则具体模型的发布消息。OpenAI相关内容涉及API。发布消息可先拆成三个检查项：在哪些入口可用、针对哪类任务、与现有版本怎样比较。能力和速度描述属于发布方陈述，实际选择还要核对开放条件与同任务对照结果。",
+      "reading": "## 来源事实\n\n公开来源为 OpenAI，来源发布时间为 2026-12-18T08:00:00+00:00。原标题是一则具体模型的发布消息。标题与订阅信息涉及API。\n\n## 短解读（分析）\n\n发布消息可先拆成三个检查项：在哪些入口可用、针对哪类任务、与现有版本怎样比较。能力和速度描述属于发布方陈述，实际选择还要核对开放条件与同任务对照结果。",
+      "question": "文档是否说明开放入口和限制？同任务下的质量、耗时与费用如何比较？",
+      "tags": [
+        "API",
+        "模型进展"
+      ],
+      "content_kind": "brief",
+      "summary_kind": "rule_based_brief",
+      "evidence_kind": "public_feed_metadata"
     }
   ]
 }
